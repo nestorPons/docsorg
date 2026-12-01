@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "created_at": "2026-11-30T08:57:22Z",
+  "project": "OrgDocs",
+  "files": {
+    ".gitignore": {
+      "hash": "f15f5dddd349b9aa934fc37ecbfb44a649a660924500e1abeb3557bdaadffd62",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "AGENTS.md": {
+      "hash": "06035c1eaa800719b2713bdab3bed2581c5913c42a96722b9821d873cf6b43fe",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "README.md": {
+      "hash": "e8d53fa215dfdf0e3145eb2372e43d93cf6b320bde396807ebb7ee67bdbd9f18",
+      "indexed_at": "2026-11-30T12:47:08Z"
+    },
+    "cmd/docsorg/main.go": {
+      "hash": "47de6904c82c9f9df156e308e6faded7c49ef5eeeb97dcd3a0ac8e04a2499c35",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "go.mod": {
+      "hash": "c6899fe360fd7b776f74b4afecc4e788279d3da3807dca65e258cf4abed3df72",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "go.sum": {
+      "hash": "e2a25888dc6d49c26ee5f9f3098b34af0bbf7c3c333d25c1288019b7625701e4",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/chunker/chunker.go": {
+      "hash": "4e506e7ad131740c4972856d1f77e7c1b6c5e38a427b4543b3f45caf25b52d3e",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/chunker/chunker_test.go": {
+      "hash": "371ec943f3d17f7f789e3ef667531cbddec1b7f04276ba1ae7bb8d16ab21a0c1",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/cli/args.go": {
+      "hash": "71ac80f947b1afed9b6db2d8c8a4e39f90d8e5622bfc349d13474c38170ddc87",
+      "indexed_at": "2026-11-30T12:09:33Z"
+    },
+    "internal/cli/args_test.go": {
+      "hash": "1707ce4f4f3c5a2acb691b3269953278da829110025ba41de0da8e399bc2e342",
+      "indexed_at": "2026-11-30T12:09:33Z"
+    },
+    "internal/cli/cli.go": {
+      "hash": "f79125945b12295be125211f44a5393ac831de6038400e40ac40cac970c5ee3b",
+      "indexed_at": "2026-11-30T12:47:08Z"
+    },
+    "internal/cli/doc.go": {
+      "hash": "e9c49e87793d1f97c5de189d4d17b11b6b1567dc6416e882e3e19f05fb2d39ea",
+      "indexed_at": "2026-11-30T12:09:33Z"
+    },
+    "internal/cli/doctor.go": {
+      "hash": "433c25ebcd2f703ec04ab95a73f9688e00d0678331500a9b8b52cd18369931c4",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/import_test.go": {
+      "hash": "bb81aeb1143b443758383887f0766374ac9cff5d7b3735dd68fde79c13fbeea2",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/index.go": {
+      "hash": "4c6d625c78cff20f45f695c5ff38aa844acb08ab4c3fce3818a6c0be0347935c",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/init.go": {
+      "hash": "ed776908de7a4009dcda412784f9a10a9ace2a3ad01965a27e29191cd4e56478",
+      "indexed_at": "2026-11-30T12:47:08Z"
+    },
+    "internal/cli/init_test.go": {
+      "hash": "85289035183ab0c55a1eb729311a7f8af89d498a80d181fe8e38e9f6e61a01cf",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/log.go": {
+      "hash": "e1ddde4b90a989e4d8c70f8e6dd6271735ee3150089dda16399e2d8bb9ced004",
+      "indexed_at": "2026-11-30T12:09:33Z"
+    },
+    "internal/cli/mcp.go": {
+      "hash": "e7a01718000bb293038c500dcd2a862c94a4f60e35a3e0243e0499fbc735eebf",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/opencode.go": {
+      "hash": "a0e80094940fd9f0c217545fa794706ba3ebc07fd5b3159cbd9ffa5d6470ecaa",
+      "indexed_at": "2026-11-30T12:47:08Z"
+    },
+    "internal/cli/opencode_test.go": {
+      "hash": "9f8d78e600c7488fcf39ae16188936329bead79aa3f125a3edacd014d8ff584b",
+      "indexed_at": "2026-11-30T12:47:08Z"
+    },
+    "internal/cli/project.go": {
+      "hash": "0e51f6907589a6c08ac8abb3891f658e6c9d1bbcdef3b447e7dec3107332fa87",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/scan.go": {
+      "hash": "9227d7de4aecad51b07f97b8b46d640889804eb60373fa9f4a7ba129b216bcca",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/search.go": {
+      "hash": "ed754daae12cd4c6170aa4c7272a01f1072bd8dddd530c7b08a42aa46944fd8b",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/cli/status.go": {
+      "hash": "993bdd1c7da6a2482ffc13c13fa7e3de63093177a5fa8e809ae511b13ed999b3",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/config/config.go": {
+      "hash": "5c7094943b676fe0ac7708e359d57127f0f7d0ca0179041cd654e3c159e4131c",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/config/config_test.go": {
+      "hash": "149fd58a002dfaede5f57d138b24f50b3552598fbf4ab8edfe2808fc357427fd",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/doctor/doctor.go": {
+      "hash": "dd941d6f19ab6c5fb4f9868f3f88fd5b777a372dc9bd24735d129ebe9fe15e84",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/doctor/doctor_test.go": {
+      "hash": "c53bf3c1334633617373db98f54c348eea30070497a28485d7105f5493deceef",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/document/document.go": {
+      "hash": "01a489cd507f571b9b583eb7598c898c8e23a567f544ef01cf68ea68c54e3b26",
+      "indexed_at": "2026-11-30T10:22:45Z"
+    },
+    "internal/document/document_test.go": {
+      "hash": "d417a4df705544dc632d4cc792f0f31c6ca8d9a03e38147fd2c26ec6bf33ec7e",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/embedding/embedding.go": {
+      "hash": "7696d375562985729d17a5b06e35f201ec6b978e1231e331b7773f4f7613228e",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/embedding/embedding_test.go": {
+      "hash": "948bffb895e0894c1e65db6273a52d1c64235b4b1152c3ab63181bc48f493155",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/indexer/advanced_test.go": {
+      "hash": "6287b8dee36890c55b335ff3f3ac63b3f7371acd06304f1bebc61850cc62aa06",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/indexer/indexer.go": {
+      "hash": "df2e97958aa481b8c3d61381d1c3e80476b3f3355ecb44c91bfdf7eec8fbe698",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/indexer/indexer_test.go": {
+      "hash": "10171b70f9cf7b3fde82f6a4ddd19905a6654d6cdd1cfdd2c99807022cba5b1a",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/kbase/kbase.go": {
+      "hash": "d2faa1343af96c2fc29731af977f16cdc93c8eac0d6d85df844f4fe241d9d394",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/kbase/kbase_test.go": {
+      "hash": "a915fbf7408b88c10e26371730ee3f56a11b99b49cfe4b30ded881d186872e3e",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/manifest/manifest.go": {
+      "hash": "180067553d172fa7657a6179bc4fd2821b1d24fd6a26cfc9704f4d7ee107803a",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/mcp/mcp.go": {
+      "hash": "1649b23f77b4723823d4cccbd9351d8163aa040495f609533e4c60720d620768",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/mcp/mcp_test.go": {
+      "hash": "5268363c920b7a0db73cab4fa441c8a512231359004edc0c637aa55963cf6e9d",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/parser/parser.go": {
+      "hash": "5c2d613465c08c021cad5e12e6217347392dbbd7f4a45426431d67bb710873f7",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/parser/parser_test.go": {
+      "hash": "5f7077a67bbcda303bac7c0c1005fc62504b52720140738df39c89aacce8df57",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/repository/exclude.go": {
+      "hash": "78a1538197bec18a2ba50b9f265554399cdaa9c0193593cbf8e09021379bf880",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/repository/exclude_test.go": {
+      "hash": "b163fea7400486712c12a0fda5cc199ede81d5ae6ea9a3e0a450ed9bd9dc949b",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/repository/repository.go": {
+      "hash": "cd2ec58b31c9dcfda92718cbf5f4be6be797a41b4b3e087b274587f4e72ffdb4",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/repository/repository_test.go": {
+      "hash": "b2af68d9d154632b45c7b3e573356153f9bf0f831388be8cb6ee0d7c774156a6",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/retriever/retriever.go": {
+      "hash": "0c1c5f229de98462e0226dfeacba34e046c129504487f7bf9c55ebde030adbbb",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/retriever/retriever_test.go": {
+      "hash": "e2b69b99ec2d2dae15c4806b589e40a1e78ad87fc7a272c6717d115bf50524d9",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/scanner/scanner.go": {
+      "hash": "724154a5002d9f26c5bb76c242820a557719a1e7ac233a10a3839fc55559fb6f",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/scanner/scanner_test.go": {
+      "hash": "61eb7562cd8ad1927f3fb70b17d549690004a71da98702a23345d687bc1cea45",
+      "indexed_at": "2026-11-30T11:32:42Z"
+    },
+    "internal/storage/db.go": {
+      "hash": "9f22f5469dbb8fb84458c3aa55ce4f948e2d3a52ebd7335238be25980c2f2ba6",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/storage/db_test.go": {
+      "hash": "be7235a424b434ee0226986c73d15a2317eb64b1149fbde16853d34b57e499a6",
+      "indexed_at": "2026-11-30T09:48:48Z"
+    },
+    "internal/storage/migrations.go": {
+      "hash": "2a4b680cfd9d9aa963c16ed6cb1e53a2f40c3120cef922365b16cb9a8580ccfd",
+      "indexed_at": "2026-11-30T10:22:45Z"
+    },
+    "internal/storage/store.go": {
+      "hash": "81d79d1c834602c21d1edbf94cd6be4de4f17bbee207a88249c5dbc45b8bbbe9",
+      "indexed_at": "2026-11-30T10:22:45Z"
+    },
+    "opencode.json": {
+      "hash": "afd39b4edd3618088a0c0a253ba8f9991dab2885dbc78ef173458b23c49ee8fa",
+      "indexed_at": "2026-11-30T12:35:19Z"
+    }
+  }
+}

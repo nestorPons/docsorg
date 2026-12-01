@@ -1,0 +1,45 @@
+version: 1
+project:
+    name: DocsOrg
+    description: Sistema agéntico para organizar la documentación
+repository:
+    root: .
+exclude:
+    - .git
+    - .docsorg/index
+    - .docsorg/generated
+    - .docsorg/config.yaml
+    - .docsorg/manifest.json
+    - .docsorg/knowledge.db
+    - vendor
+    - node_modules
+    - dist
+    - build
+    - coverage
+    - .cache
+    - '*.log'
+    - .env
+    - .env.*
+    - '*.pem'
+    - '*.key'
+    - '*.p12'
+    - '*.pfx'
+    - id_rsa
+    - id_rsa.pub
+    - id_ed25519
+    - id_ed25519.pub
+    - secrets
+    - credentials
+    - '*.secret'
+storage:
+    database: knowledge.db
+embedding:
+    provider: hashing
+    model: ""
+    dimension: 256
+limits:
+    max_file_size_bytes: 1048576
+    max_fragments: 20
+    max_fragment_chars: 2000
+mcp:
+    transport: stdio

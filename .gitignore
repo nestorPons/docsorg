@@ -1,0 +1,6 @@
+/orgdocs
+/bin/
+*.test
+# Derived structural map (rebuildable). The knowledge database is the
+# source and is versioned.
+.docsorg/generated/
